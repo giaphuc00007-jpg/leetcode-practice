@@ -122,6 +122,7 @@ Personal repository tracking my solutions for LeetCode
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/giaphuc00007-jpg/leetcode-practice/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/giaphuc00007-jpg/leetcode-practice/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0086-partition-list](https://github.com/giaphuc00007-jpg/leetcode-practice/tree/master/0086-partition-list) |
+| [0092-reverse-linked-list-ii](https://github.com/giaphuc00007-jpg/leetcode-practice/tree/master/0092-reverse-linked-list-ii) |
 ## Recursion
 |  |
 | ------- |
